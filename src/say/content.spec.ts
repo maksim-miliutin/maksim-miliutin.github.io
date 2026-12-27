@@ -280,3 +280,24 @@ describe('the map', () =>
 		}
 	});
 });
+
+
+describe('the December portfolio update', () =>
+{
+	it('links the French projects and describes the current private game stack', () =>
+	{
+		for (const tongue of TONGUES)
+		{
+			expect(work(tongue, 'PassageRéel').ways?.[0]?.href).toBe('https://passagereel.org/');
+			expect(work(tongue, 'ScanJustif').ways?.[0]?.href).toBe('https://scanjustif.org/');
+			const game = work(tongue, 'Private browser games');
+			expect(game.shelf).toBe('going');
+			expect(game.ways).toBeUndefined();
+			for (const term of ['TypeScript', 'JavaScript', 'HTML'])
+			{
+				expect(game.what).toContain(term);
+			}
+			expect(game.what).not.toMatch(/Rust|UIKit|ARM64/);
+		}
+	});
+});
