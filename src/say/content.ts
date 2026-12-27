@@ -79,9 +79,7 @@ const EN =
 		heading: 'What I am doing now',
 		lines:
 		[
-			'I launched Plafond on leplafond.org, with commune search across Île-de-France '
-			+ 'and the Lyon metropolitan area. I am back to working on FileSweep, my Windows '
-			+ 'duplicate-file finder built with Rust and Tauri.',
+			'I maintain Plafond and ScanJustif, and continue building PassageRéel with public transport data. I am also developing a private browser game for a friend using TypeScript, JavaScript and HTML, with Codex and my own engineering instructions.',
 
 			'Obxod reached v1.0.0: a complete Windows DPI-bypass application built in Go, '
 			+ 'with automatic method selection, a desktop interface, and live rule switching '
@@ -89,8 +87,7 @@ const EN =
 			+ 'release too. It captures speaker audio during calls, recognises speech locally, '
 			+ 'and displays translated subtitles over the desktop.',
 
-			'Looking for a full-stack or backend role where I keep this much ownership and '
-			+ 'learn from people who have run systems larger than mine.',
+			'Open to freelance and remote projects while looking for a full-stack or backend role in Europe with visa sponsorship.',
 		],
 	},
 
@@ -99,7 +96,7 @@ const EN =
 		{ figure: '70+', label: 'orders' },
 		{ figure: '2026', label: 'running since' },
 		{ figure: '1', label: 'engineer' },
-		{ figure: '5', label: 'shipped solo' },
+		{ figure: '7', label: 'shipped solo' },
 	],
 
 	works:
@@ -367,7 +364,8 @@ const EN =
 						+ 'the Lyon metropolitan area. Rent-cap checks cover Paris, Est Ensemble, '
 						+ 'Plaine Commune, Lyon and Villeurbanne. There is a separate check for '
 						+ 'rent increases between tenancies. Playwright tests cover desktop '
-						+ 'browsers and emulated iPhones.',
+						+ 'browsers and emulated iPhones.'
+						+ ' The Lyon 2026–2027 source audit matched 233 IRIS assignments, 600 rates and 100 furnished supplements.',
 				},
 				{
 					head: 'What I learnt',
@@ -381,6 +379,64 @@ const EN =
 						+ 'keep the proofs until a day already past.',
 				},
 			],
+		},
+		{
+			name: 'PassageRéel',
+			what: 'Public transport maps, route and stop analysis, and punctuality figures for French networks. React · TypeScript · Python · Cloudflare Workers/D1.',
+			shelf: 'out',
+			figure: 'shipped',
+			ways:
+			[
+				{ label: 'Visit website', href: 'https://passagereel.org/' },
+				{ label: 'Open code', href: 'https://github.com/maksim-miliutin/passagereel' },
+			],
+			story:
+			[
+				{
+					head: 'What I wanted to measure',
+					body: 'A timetable describes the plan, not an arrival. I wanted to distinguish a reported zero delay from missing information before calculating punctuality.',
+				},
+				{
+					head: 'How I collect the data',
+					body: 'The ZOU! Express collector polls GTFS-Realtime every minute, keeps observations in D1 for 36 hours, and replays them against dated GTFS schedules.',
+				},
+				{
+					head: 'What I learnt',
+					body: 'The site separates observations from published network figures. It now includes route maps, accessibility information, commune pages and comparisons; a missing observation is never proof of punctuality.',
+				},
+			],
+		},
+		{
+			name: 'ScanJustif',
+			what: 'Browser-based checks for medical quotes and invoices, and a directory of care providers in Île-de-France. React · TypeScript · MapLibre.',
+			shelf: 'out',
+			figure: 'shipped',
+			ways:
+			[
+				{ label: 'Visit website', href: 'https://scanjustif.org/' },
+				{ label: 'Open code', href: 'https://github.com/maksim-miliutin/scanjustif' },
+			],
+			story:
+			[
+				{
+					head: 'What I wanted to check',
+					body: 'A patient should be able to read a dental, optical or hearing-aid quote before signing it, and understand the figures on a care invoice.',
+				},
+				{
+					head: 'How it works',
+					body: 'PDF or photo recognition for dental quotes runs on the device. The map combines FINESS+ and RPPS, with PMTiles requested as the user zooms or moves around.',
+				},
+				{
+					head: 'What I learnt',
+					body: 'The four document checks and the care map solve different steps of the same problem. The directory helps find another provider, without turning a quote check into medical advice.',
+				},
+			],
+		},
+		{
+			name: 'Private browser games',
+			what: 'Private browser games for a friend. Current implementation uses TypeScript, JavaScript and HTML for game logic, animations and responsive layouts.',
+			shelf: 'going',
+			figure: 'in development',
 		},
 		{
 			name: 'FileSweep',
@@ -665,9 +721,7 @@ const RU: Copy =
 		heading: 'Чем занят сейчас',
 		lines:
 		[
-			'Выпустил Plafond на leplafond.org. Поиск охватывает коммуны Иль-де-Франса '
-			+ 'и Лионской метрополии. Вернулся к FileSweep, приложению на Rust и Tauri '
-			+ 'для поиска дубликатов файлов в Windows.',
+			'Поддерживаю Plafond и ScanJustif, развиваю PassageRéel на открытых транспортных данных. Также делаю приватную браузерную игру для подруги на TypeScript, JavaScript и HTML с помощью Codex и собственных инженерных инструкций.',
 
 			'Obxod дошёл до v1.0.0: законченное приложение на Go для обхода DPI на Windows, '
 			+ 'с автоматическим подбором метода, оконным интерфейсом и сменой правил на лету, '
@@ -675,8 +729,7 @@ const RU: Copy =
 			+ 'публичный выпуск: во время звонка он берёт звук из динамиков, распознаёт речь '
 			+ 'на самом компьютере и показывает переведённые субтитры поверх рабочего стола.',
 
-			'Ищу работу на фулстеке или бэкенде, где останется столько же '
-			+ 'ответственности и появятся люди, водившие системы больше моих.',
+			'Открыт к фрилансу и удалённым проектам, параллельно ищу работу на фулстеке или бэкенде в Европе с визовой поддержкой.',
 		],
 	},
 
@@ -685,7 +738,7 @@ const RU: Copy =
 		{ figure: '70+', label: 'заказов' },
 		{ figure: '2026', label: 'работает с' },
 		{ figure: '1', label: 'разработчик' },
-		{ figure: '5', label: 'выпущено в одиночку' },
+		{ figure: '7', label: 'выпущено в одиночку' },
 	],
 
 	works:
@@ -954,7 +1007,8 @@ const RU: Copy =
 						+ 'Лионской метрополии. Потолок аренды проверяется в Париже, Est Ensemble, '
 						+ 'Plaine Commune, Лионе и Вильёрбанне. Есть отдельная проверка повышения '
 						+ 'аренды при смене жильца. Тесты Playwright проверяют сайт в настольных '
-						+ 'браузерах и в эмуляции iPhone.',
+						+ 'браузерах и в эмуляции iPhone.'
+						+ ' При сверке с источником Лиона за 2026–2027 совпали 233 привязки IRIS, 600 ставок и 100 надбавок за меблированное жильё.',
 				},
 				{
 					head: 'Чему научился',
@@ -968,6 +1022,64 @@ const RU: Copy =
 						+ 'хозяина хранить документы до дня, который уже прошёл.',
 				},
 			],
+		},
+		{
+			name: 'PassageRéel',
+			what: 'Карты транспорта, анализ линий и остановок, показатели пунктуальности французских сетей. React · TypeScript · Python · Cloudflare Workers/D1.',
+			shelf: 'out',
+			figure: 'выпущен',
+			ways:
+			[
+				{ label: 'Открыть сайт', href: 'https://passagereel.org/' },
+				{ label: 'Открыть код', href: 'https://github.com/maksim-miliutin/passagereel' },
+			],
+			story:
+			[
+				{
+					head: 'Что я хотел измерить',
+					body: 'Расписание описывает план, а не прибытие. Мне важно отличать переданную нулевую задержку от отсутствия сведений до расчёта пунктуальности.',
+				},
+				{
+					head: 'Как собираю данные',
+					body: 'Сборщик ZOU! Express опрашивает GTFS-Realtime каждую минуту, сохраняет наблюдения в D1 на 36 часов и сопоставляет их с расписаниями GTFS по датам.',
+				},
+				{
+					head: 'Чему научился',
+					body: 'Сайт разделяет наблюдения и опубликованные показатели сетей. Есть карты линий, сведения о доступности, страницы коммун и сравнения; пропуск данных не означает прибытие вовремя.',
+				},
+			],
+		},
+		{
+			name: 'ScanJustif',
+			what: 'Проверки медицинских смет и счетов в браузере, а также карта медицинских адресов Иль-де-Франса. React · TypeScript · MapLibre.',
+			shelf: 'out',
+			figure: 'выпущен',
+			ways:
+			[
+				{ label: 'Открыть сайт', href: 'https://scanjustif.org/' },
+				{ label: 'Открыть код', href: 'https://github.com/maksim-miliutin/scanjustif' },
+			],
+			story:
+			[
+				{
+					head: 'Что я хотел проверить',
+					body: 'Пациенту нужно разобраться в смете стоматолога, оптика или специалиста по слуховым аппаратам до её подписания и понять суммы в счёте за лечение.',
+				},
+				{
+					head: 'Как это работает',
+					body: 'Распознавание PDF и фото стоматологических смет работает на устройстве. Карта объединяет FINESS+ и RPPS; PMTiles загружаются по мере движения по карте.',
+				},
+				{
+					head: 'Чему научился',
+					body: 'Четыре проверки документов и карта помогают на разных этапах. По карте можно найти другого специалиста, не превращая проверку сметы в медицинскую консультацию.',
+				},
+			],
+		},
+		{
+			name: 'Private browser games',
+			what: 'Приватные браузерные игры для подруги. Сейчас использую TypeScript, JavaScript и HTML для игровой логики, анимаций и адаптивной вёрстки.',
+			shelf: 'going',
+			figure: 'в разработке',
 		},
 		{
 			name: 'FileSweep',
@@ -1251,9 +1363,7 @@ const FR: Copy =
 		heading: 'Ce que je fais en ce moment',
 		lines:
 		[
-			'J’ai mis Plafond en ligne sur leplafond.org, avec une recherche par commune '
-			+ 'en Île-de-France et dans la Métropole de Lyon. J’ai repris FileSweep, mon '
-			+ 'outil en Rust et Tauri pour trouver les fichiers en double sous Windows.',
+			'Je maintiens Plafond et ScanJustif et je poursuis PassageRéel à partir de données ouvertes sur les transports. Je développe aussi un jeu privé pour une amie, en TypeScript, JavaScript et HTML, avec Codex et mes propres consignes de développement.',
 
 			'Obxod est arrivé à la v1.0.0 : une application Windows complète de contournement '
 			+ 'du DPI, écrite en Go, avec le choix automatique de la méthode, une interface de '
@@ -1262,9 +1372,7 @@ const FR: Copy =
 			+ 'haut-parleurs pendant les appels, reconnaît la parole en local et affiche des '
 			+ 'sous-titres traduits par-dessus le bureau.',
 
-			'Je cherche un poste full stack ou back end où je garde autant de '
-			+ 'responsabilité et où j’apprends de gens qui ont mené des systèmes '
-			+ 'plus grands que les miens.',
+			'Je suis ouvert aux missions freelance et à distance, tout en cherchant un poste full stack ou back end en Europe avec accompagnement visa.',
 		],
 	},
 
@@ -1273,7 +1381,7 @@ const FR: Copy =
 		{ figure: '70+', label: 'commandes' },
 		{ figure: '2026', label: 'en service depuis' },
 		{ figure: '1', label: 'ingénieur' },
-		{ figure: '5', label: 'livrés seul' },
+		{ figure: '7', label: 'livrés seul' },
 	],
 
 	works:
@@ -1558,7 +1666,8 @@ const FR: Copy =
 						+ 'à Est Ensemble, à Plaine Commune, à Lyon et à Villeurbanne. Un '
 						+ 'calculateur vérifie aussi la hausse du loyer lors d’une nouvelle '
 						+ 'location. Les tests Playwright couvrent les navigateurs de bureau '
-						+ 'et l’émulation d’iPhone.',
+						+ 'et l’émulation d’iPhone.'
+						+ ' La comparaison avec la source lyonnaise 2026–2027 a confirmé 233 rattachements IRIS, 600 tarifs et 100 suppléments pour les logements meublés.',
 				},
 				{
 					head: 'Ce que j’ai appris',
@@ -1573,6 +1682,64 @@ const FR: Copy =
 						+ 'justificatifs jusqu’à un jour déjà passé.',
 				},
 			],
+		},
+		{
+			name: 'PassageRéel',
+			what: 'Cartes des transports, analyse des lignes et des arrêts, chiffres de ponctualité des réseaux français. React · TypeScript · Python · Cloudflare Workers/D1.',
+			shelf: 'out',
+			figure: 'publié',
+			ways:
+			[
+				{ label: 'Ouvrir le site', href: 'https://passagereel.org/' },
+				{ label: 'Code source', href: 'https://github.com/maksim-miliutin/passagereel' },
+			],
+			story:
+			[
+				{
+					head: 'Ce que je voulais mesurer',
+					body: 'Un horaire décrit un trajet prévu, pas une arrivée. Je voulais distinguer un retard nul transmis par le réseau d’une donnée absente avant de calculer la ponctualité.',
+				},
+				{
+					head: 'Comment je collecte les données',
+					body: 'Le collecteur ZOU! Express interroge GTFS-Realtime chaque minute, conserve les observations dans D1 pendant 36 heures et les rapproche des horaires GTFS datés.',
+				},
+				{
+					head: 'Ce que j’ai appris',
+					body: 'Le site distingue les observations des chiffres publiés par les réseaux. Il propose des cartes, des informations d’accessibilité, des fiches communales et des comparaisons. Une donnée absente ne prouve pas une arrivée à l’heure.',
+				},
+			],
+		},
+		{
+			name: 'ScanJustif',
+			what: 'Vérification de devis et de factures de soins dans le navigateur, et carte des professionnels en Île-de-France. React · TypeScript · MapLibre.',
+			shelf: 'out',
+			figure: 'publié',
+			ways:
+			[
+				{ label: 'Ouvrir le site', href: 'https://scanjustif.org/' },
+				{ label: 'Code source', href: 'https://github.com/maksim-miliutin/scanjustif' },
+			],
+			story:
+			[
+				{
+					head: 'Ce que je voulais vérifier',
+					body: 'Un patient doit pouvoir relire un devis dentaire, optique ou d’aide auditive avant de le signer et comprendre les montants d’une facture de soins.',
+				},
+				{
+					head: 'Comment cela fonctionne',
+					body: 'Les PDF et photos de devis dentaires sont reconnus sur l’appareil. La carte combine FINESS+ et RPPS ; les tuiles PMTiles se chargent au fil de la navigation.',
+				},
+				{
+					head: 'Ce que j’ai appris',
+					body: 'Les quatre vérifications et la carte répondent à des besoins différents. La carte permet de chercher un autre professionnel sans transformer la lecture d’un devis en conseil médical.',
+				},
+			],
+		},
+		{
+			name: 'Private browser games',
+			what: 'Jeux privés dans le navigateur pour une amie. Je travaille en TypeScript, JavaScript et HTML sur la logique, les animations et les interfaces adaptées aux écrans.',
+			shelf: 'going',
+			figure: 'en développement',
 		},
 		{
 			name: 'FileSweep',

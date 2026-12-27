@@ -8,7 +8,7 @@ describe('the stories behind the work', () =>
 	it('tells one for the projects that have something to tell', () =>
 	{
 		expect(told.map((one) => one.name).sort())
-			.toEqual(['FileSweep', 'NetCheck', 'Netwatch', 'Obxod', 'Plafond', 'Sublayer']);
+			.toEqual(['FileSweep', 'NetCheck', 'Netwatch', 'Obxod', 'PassageRéel', 'Plafond', 'ScanJustif', 'Sublayer']);
 	});
 
 	it('starts with the problem and ends with a lesson or the next step', () =>
@@ -86,7 +86,7 @@ describe('what makes a story worth reading', () =>
 		const open = told.filter((one) => one.ways !== undefined);
 
 		expect(open.map((one) => one.name))
-			.toEqual(['Netwatch', 'Obxod', 'Sublayer', 'Plafond', 'FileSweep']);
+			.toEqual(['Netwatch', 'Obxod', 'Sublayer', 'Plafond', 'PassageRéel', 'ScanJustif', 'FileSweep']);
 	});
 });
 
@@ -107,14 +107,14 @@ describe('the shelves', () =>
 		expect(places).toEqual([...places].sort((a, b) => a - b));
 	});
 
-	it('counts five shipped, which is what the tally claims', () =>
+	it('counts seven shipped, which is what the tally claims', () =>
 	{
 		const shipped = WORKS.filter((one) => one.shelf === 'out');
 
 		const claimed = TALLY.find((one) => one.label === 'shipped solo');
 
 		expect(shipped.map((one) => one.name))
-			.toEqual(['Bronyka Shop', 'Netwatch', 'Obxod', 'Sublayer', 'Plafond']);
+			.toEqual(['Bronyka Shop', 'Netwatch', 'Obxod', 'Sublayer', 'Plafond', 'PassageRéel', 'ScanJustif']);
 		expect(claimed?.figure).toBe(String(shipped.length));
 	});
 
